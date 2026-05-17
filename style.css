@@ -74,3 +74,10 @@ color: white;
 #taskList {
 list-style: none;
 }
+
+li {
+background: #334155;
+padding: 12px;
+border-radius: 8px;
+margin-bottom: 10px;
+}
