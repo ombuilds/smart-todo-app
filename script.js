@@ -15,10 +15,43 @@ return;
 
 const li = document.createElement("li");
 
-li.textContent = taskText;
+li.innerHTML = ` <span>${taskText}</span>
+
+  <div class="task-buttons">
+    <button class="complete-btn">✔</button>
+    <button class="delete-btn">✖</button>
+  </div>
+`;
 
 taskList.appendChild(li);
+
+const deleteBtn = li.querySelector(".delete-btn");
+
+deleteBtn.addEventListener("click", function () {
+
+li.remove();
+
+});
+
+
+
 
 taskInput.value = "";
 
 });
+
+
+taskInput.addEventListener("keydown", function (event) {
+
+if (event.key === "Enter") {
+
+
+addTaskBtn.click();
+
+
+}
+
+});
+
+
+
